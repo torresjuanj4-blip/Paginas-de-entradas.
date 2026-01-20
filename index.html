@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Entradas - Evento Exclusivo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Evento<span class="logo-accent">Live</span></h1>
+      <nav class="nav">
+        <a href="#entradas">Entradas</a>
+        <a href="#info">Info</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h2 class="hero-title">Noche Inolvidable — Vive la Experiencia</h2>
+          <p class="hero-sub">Sábado, 14 de Marzo · Arena Central · 21:00</p>
+          <p class="hero-desc">Entradas limitadas. Asegura tu lugar para una jornada llena de música, sorpresas y experiencias VIP.</p>
+          <div class="hero-ctas">
+            <button class="btn btn-primary" data-ticket="general">Comprar Entradas</button>
+            <a class="btn btn-ghost" href="#info">Más Información</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <img src="https://www.mastermarketing-valencia.com/marketing-digital/wp-content/uploads/sites/1/2018/11/label-2016248_1280-1024x1024.png" alt="Concierto en vivo">
+          <div class="hero-badge">14 Mar · Arena Central</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="entradas" class="tickets section">
+      <div class="container">
+        <h3 class="section-title">Opciones de entradas</h3>
+        <div class="cards">
+          <div class="card">
+            <h4>General</h4>
+            <p class="price">$25</p>
+            <p class="muted">Acceso general al recinto</p>
+            <ul class="perks">
+              <li>Acceso a zona general</li>
+              <li>Merch de edición limitada (sujeto a disponibilidad)</li>
+            </ul>
+            <button class="btn btn-outline" data-ticket="general" data-price="25">Seleccionar</button>
+          </div>
+
+          <div class="card card-popular">
+            <span class="badge">Más Vendida</span>
+            <h4>Preferente</h4>
+            <p class="price">$45</p>
+            <p class="muted">Mejores ubicaciones y acceso rápido</p>
+            <ul class="perks">
+              <li>Fila preferente</li>
+              <li>Entrada rápida sin colas</li>
+            </ul>
+            <button class="btn btn-primary" data-ticket="preferente" data-price="45">Seleccionar</button>
+          </div>
+
+          <div class="card">
+            <h4>VIP</h4>
+            <p class="price">$90</p>
+            <p class="muted">Meet & Greet + asientos premium</p>
+            <ul class="perks">
+              <li>Meet & Greet con artista</li>
+              <li>Asientos premium y acceso a lounge</li>
+            </ul>
+            <button class="btn btn-outline" data-ticket="vip" data-price="90">Seleccionar</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="section gallery">
+      <div class="container">
+        <h3 class="section-title">Galería</h3>
+        <div class="gallery-grid">
+          <figure>
+            <img src="https://source.unsplash.com/featured/?crowd,concert" alt="Público emocionado">
+            <figcaption>Ambiente en vivo</figcaption>
+          </figure>
+          <figure>
+            <img src="https://source.unsplash.com/featured/?stage,lights" alt="Luces en el escenario">
+            <figcaption>Producción y luces</figcaption>
+          </figure>
+          <figure>
+            <img src="https://source.unsplash.com/featured/?vip,backstage" alt="Área VIP">
+            <figcaption>Zona VIP exclusiva</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="info" class="info section dark-section">
+      <div class="container">
+        <h3 class="section-title">¿Qué incluye?</h3>
+        <ul class="features">
+          <li>Experiencia en vivo con producción de alta calidad</li>
+          <li>Zona de comida y bebidas</li>
+          <li>Merch oficial limitado</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <h3 class="section-title">Preguntas Frecuentes</h3>
+        <details>
+          <summary>¿Puedo cambiar mi entrada?</summary>
+          <p>Las entradas son transferibles, revisa condiciones en el correo de confirmación.</p>
+        </details>
+        <details>
+          <summary>¿Hay reembolsos?</summary>
+          <p>Solo por cancelación del evento. Consulta términos completos.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 EventoLive. Todos los derechos reservados.</p>
+      <div class="social">Síguenos en redes</div>
+    </div>
+  </footer>
+
+  <!-- Modal de compra -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" aria-label="Cerrar">✕</button>
+      <h4>Comprar Entrada</h4>
+      <form id="buyForm">
+        <label>Tipo de entrada</label>
+        <input type="text" id="ticketType" name="ticketType" readonly>
+        <label>Precio</label>
+        <input type="text" id="ticketPrice" name="ticketPrice" readonly>
+        <label>Nombre completo</label>
+        <input type="text" id="buyerName" name="buyerName" required>
+        <label>Email</label>
+        <input type="email" id="buyerEmail" name="buyerEmail" required>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Pagar</button>
+          <button type="button" class="btn btn-ghost modal-close">Cancelar</button>
+        </div>
+      </form>
+      <div id="success" class="success" hidden>¡Compra simulada exitosa! Revisa tu email.</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
